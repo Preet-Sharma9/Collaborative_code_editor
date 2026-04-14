@@ -58,38 +58,6 @@ Collaborative Code Editor is a web-based platform designed for developers, stude
 - MongoDB Atlas account
 - GitHub account (for OAuth)
 
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/RjyavardhanSingh/Collaborative_code_editor.git
-   cd Collaborative_code_editor
-   ```
-2. **Install backend dependencies:**
-   ```bash
-   cd Server
-   npm install
-   ```
-3. **Install frontend dependencies:**
-   ```bash
-   cd ../Client
-   npm install
-   ```
-4. **Configure environment variables:**
-   - See `.env.example` in both `Server` and `Client` for required variables
-   - Set up MongoDB URI, GitHub OAuth keys, and client/server URLs
-5. **Run the development servers:**
-   - **Backend:**
-     ```bash
-     cd Server
-     npm run dev
-     ```
-   - **Frontend:**
-     ```bash
-     cd Client
-     npm run dev
-     ```
-
 ## 📋 Usage
 
 1. Register or log in (GitHub OAuth supported)
@@ -122,10 +90,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Contact
 
-Rjyavardhan Singh - [GitHub Profile](https://github.com/RjyavardhanSingh)
-
-Project Link: [https://github.com/RjyavardhanSingh/Collaborative_code_editor](https://github.com/RjyavardhanSingh/Collaborative_code_editor)
-
----
-
-> _"Remember: Friends don't let friends code alone. Unless they're writing infinite loops—then, maybe, let them!"_ 😄
+Preet Sharma - [GitHub Profile](https://github.com/Preet-Sharma9)
